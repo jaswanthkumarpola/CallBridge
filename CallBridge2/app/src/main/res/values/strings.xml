@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CallBridge</string>
+    <string name="running_text">CallBridge is running</string>
+</resources>
