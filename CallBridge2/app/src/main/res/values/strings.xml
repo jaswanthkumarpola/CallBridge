@@ -1,4 +1,20 @@
 <resources>
     <string name="app_name">CallBridge</string>
     <string name="running_text">CallBridge is running</string>
+    <string name="settings_title">Call Bridge Settings</string>
+    <string name="ip_hint">Mac IP Address</string>
+    <string name="port_hint">Port</string>
+    <string name="save_button">Save &amp; Start Service</string>
+    <string name="test_button">Test Connection</string>
+    <string name="status_stopped">Service Status: Stopped</string>
+    <string name="status_running">Service Status: Running</string>
+    <string name="no_events">No events yet</string>
+    <string name="listening">Bridge active and listening...</string>
+    <string name="permissions_required">Permissions required for caller ID to work</string>
+    <string name="settings_saved">Settings Saved</string>
+    <string name="testing_connection">Testing connection to %1$s...</string>
+    <string name="connection_success">Success: Connected to Mac!</string>
+    <string name="test_successful">Test Successful!</string>
+    <string name="connection_error">Error: %1$s</string>
+    <string name="test_failed">Test Failed</string>
 </resources>
