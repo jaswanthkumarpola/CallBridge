@@ -2,7 +2,7 @@ import socket
 import subprocess
 
 HOST = "0.0.0.0"
-PORT = 5050
+PORT = 5051
 
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 server.bind((HOST, PORT))
