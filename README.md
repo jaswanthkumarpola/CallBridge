@@ -41,6 +41,11 @@ Call_Notification
 2. Run the app on your Android device
 3. Grant phone state permission
 
+### Draws--
+1. It does not work with only wifi or the bluetooth.
+2. Need to connect the phone with the cable.
+3. Main aim is to get notifications with out any cable connections, only for the mac users who use andriods.
+
 ## Architecture
 Android Phone
 │
@@ -57,4 +62,4 @@ Android Phone
  macOS Notification
 
 ## Author
-Jaswanth Pola
+Jaswanth kumar Pola
